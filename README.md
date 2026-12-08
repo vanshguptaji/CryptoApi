@@ -6,18 +6,13 @@ CryptoApi is a Swift-based iOS cryptocurrency tracking application designed to h
 
 The application brings market insights and personal portfolio management together in one place, allowing users to stay informed about the crypto market while keeping track of their investments.
 
-## 📱 App Screenshots
+<h2 align="center">📱 App Screenshots</h2>
 
-<!-- Add your application screenshots to the screenshots/ directory -->
-
-### Market Dashboard
-![Crypto Market Dashboard](screenshots/dashboard.png)
-
-### Cryptocurrency Trends
-![Cryptocurrency Market Trends](screenshots/market-trends.png)
-
-### Personal Portfolio
-![Personal Crypto Portfolio](screenshots/portfolio.png)
+<p align="center">
+  <img src="screenshots/Screenshot 2026-12-09 at 12.25.11 AM.png" width="30%" />
+  <img src="screenshots/Screenshot 2026-12-09 at 12.25.33 AM.png" width="30%" />
+  <img src="screenshots/Screenshot 2026-12-09 at 12.26.19 AM.png" width="30%" />
+</p>
 
 ## ✨ Features
 
